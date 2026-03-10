@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>1st Anniversarry</title>
+    <link rel="stylesheet" href="css/font.css" />
+    <link rel="stylesheet" href="css/bootstrap.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <section
+      class="hero-section d-flex flex-column justify-content-center align-items-center min-vh-100"
+    >
+      <h1 class="hero-title">happy 1st anniversary</h1>
+      <p class="hero-sub">my love</p>
+
+      <div class="heart"></div>
+      <span class="heart-particle"></span>
+
+      <div class="blur-circle one"></div>
+      <div class="blur-circle two"></div>
+      <div class="blur-circle three"></div>
+    </section>
+
+    <section class="message-section">
+      <div class="container h-100 d-flex align-items-center">
+        <div class="row w-100 align-items-center">
+          <!-- Left: Message -->
+          <div
+            class="col-md-6 d-flex flex-column justify-content-center text-center text-md-start"
+          >
+            <h2 class="message-title">To my love Rhylene,</h2>
+
+            <p class="message-text">
+              Happy 1st Anniversary!<br /><br />
+
+              It has been a long journey for us, and I’m grateful that we stayed
+              together despite everything we went through. The path wasn’t
+              always easy, but it helped us grow and understand what love truly
+              means.<br /><br />
+
+              From the beginning, I already knew you were a wonderful woman and
+              someone worth admiring. You matched the standards of the kind of
+              person I wanted to love. But back then, I was confused about my
+              feelings, and because of that confusion, I failed to show my true
+              intentions. I regret not choosing you and holding on to the past.
+              I learned a lot from that mistake.<br /><br />
+
+              Even after everything, you were still there loving me. I know it
+              hurt you, and you risked loving me again. When you chose to give
+              us another chance, that was the moment I decided to truly love you
+              the way you deserve.<br /><br />
+
+              Today marks one year since you accepted me as your partner, and
+              until now I have never regretted that decision. My dreams, hopes,
+              and the person I am becoming are all better because of you.<br /><br />
+
+              My life used to feel black and white, but you were the one who
+              colored it. Loving you feels natural and easy. You are the most
+              beautiful soul I have ever known.<br /><br />
+
+              I hope our love lasts a lifetime, because I will stay with you no
+              matter what.<br /><br />
+
+              Thank you for filling my life with so much love, laughter, and
+              light.<br />
+              I love you more than words can express. 💚
+            </p>
+          </div>
+
+          <!-- Right: Carousel -->
+          <div class="col-md-6">
+            <div
+              id="photoCarousel"
+              class="carousel slide"
+              data-bs-ride="carousel"
+            >
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img
+                    src="images/first.jpg"
+                    class="d-block w-100 frame"
+                    alt="Us 1"
+                  />
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="images/second.jpg"
+                    class="d-block w-100 frame"
+                    alt="Us 2"
+                  />
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="images/third.jpg"
+                    class="d-block w-100 frame"
+                    alt="Us 3"
+                  />
+                </div>
+              </div>
+
+              <!-- Controls -->
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#photoCarousel"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#photoCarousel"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+
+              <!-- Indicators -->
+              <div class="carousel-indicators">
+                <button
+                  type="button"
+                  data-bs-target="#photoCarousel"
+                  data-bs-slide-to="0"
+                  class="active"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#photoCarousel"
+                  data-bs-slide-to="1"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#photoCarousel"
+                  data-bs-slide-to="2"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="all-months"></section>
+    <div class="music-player">
+      <div class="vinyl-container">
+        <div class="vinyl" id="vinyl"></div>
+      </div>
+
+      <div class="music-controls">
+        <p class="song-title">love — wave to earth</p>
+        <button id="playBtn">❚❚</button>
+      </div>
+
+      <audio id="audio">
+        <source src="music/wave to earth - love.mp3" type="audio/mpeg" />
+      </audio>
+    </div>
+  </body>
+  <script src="js/bootstrap-script.js"></script>
+  <script src="js/jquery.js"></script>
+  <script src="js/script.js"></script>
+</html>
